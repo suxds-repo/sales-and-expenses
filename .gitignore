@@ -1,0 +1,46 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===== Virtual Environment =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== PyCharm / IDE =====
+.idea/
+*.iml
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
+# ===== Qt / PyQt =====
+*.qmlc
+*.jsc
+*.rcc
+
+# ===== Database / Config =====
+config.ini
+
+# ===== Exported data =====
+output_sales.txt
+output_charges.txt
+output_warehouses.txt
+output_expense_items.txt
+
+# ===== Temporary files =====
+*.tmp
+*.bak
+*.swp
+
+# ===== Build / dist =====
+build/
+dist/
+*.spec
